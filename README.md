@@ -9,6 +9,8 @@ to the mean. The patch scores form an anomaly map, and the mean of the highest
 
 The method is implemented in a single file, `mpad.py`.
 
+Online demo: [huggingface.co/spaces/tmt2504/MPAD](https://huggingface.co/spaces/tmt2504/MPAD).
+
 ## Method
 
 1. **Features.** Each image is resized to 672 × 672 pixels and passed through
