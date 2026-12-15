@@ -84,3 +84,8 @@ anomaly_map, image_score = model.predict("test_1.png")
 ```
 
 Higher scores indicate more anomalous patches and images.
+
+## Reproducing the results
+
+The `experiments/` folder contains the benchmark on MVTec AD and VisA (main results and ablations), the CPU
+timing script and the support images of seeds 42–46. See [experiments/README.md](experiments/README.md).
